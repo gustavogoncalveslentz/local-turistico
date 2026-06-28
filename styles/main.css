@@ -1,0 +1,21 @@
+main {
+  border: 1px solid;
+  margin-inline: 80px;
+  margin-block: 88px 65px;
+}
+
+.welcome {
+  p {
+    font: var(--text);
+    color: var(--text-headline);
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 0;
+  }
+  h1 {
+    font: var(--h1);
+    color: var(--text-primary);
+    line-height: 0;
+    padding-block: 8px 40px;
+  }
+}
