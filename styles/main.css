@@ -33,3 +33,24 @@ main {
     padding-block: 24px 44px;
   }
 }
+
+.history {
+  padding-top: 64px;
+  p {
+    font: var(--text);
+    color: var(--text-headline);
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 0;
+  }
+  h2 {
+    font: var(--h2);
+    color: var(--text-primary);
+    line-height: 0;
+    padding-block: 5px 8px;
+  }
+  span {
+    font: var(--text);
+    color: var(--text-secondary);
+  }
+}

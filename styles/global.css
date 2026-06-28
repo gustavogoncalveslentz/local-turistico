@@ -22,3 +22,7 @@ body {
   background-color: var(--background-default);
   font: var(--text);
 }
+
+.line-divider {
+  border: 1px solid var(--border-primary);
+}
