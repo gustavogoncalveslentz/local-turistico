@@ -19,3 +19,17 @@ main {
     padding-block: 8px 40px;
   }
 }
+
+.img-principal {
+  img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+  }
+  p {
+    font: var(--subtitle);
+    color: var(text-secondary);
+    text-align: center;
+    padding-block: 24px 44px;
+  }
+}
