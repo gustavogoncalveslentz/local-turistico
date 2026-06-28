@@ -144,6 +144,9 @@ main {
     line-height: 0;
     padding-block: 8px 1px;
   }
+  ul {
+    padding-bottom: 40px;
+  }
   li {
     font-weight: bold;
     &::marker {
@@ -158,5 +161,14 @@ main {
   }
   li:nth-child(3) {
     color: var(--accent-orange);
+  }
+}
+
+.final {
+  p {
+    font: var(--text);
+    color: var(--text-secondary);
+    text-align: center;
+    padding-block: 40px 65px;
   }
 }
