@@ -87,3 +87,76 @@ main {
     }
   }
 }
+
+.location-2 {
+  padding-top: 64px;
+  img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+  }
+  h3 {
+    font: var(--h3);
+    color: var(--text-primary);
+    line-height: 0;
+  }
+  p:first-of-type {
+    font: var(--text);
+    color: var(--text-secondary);
+  }
+  p:nth-of-type(2) {
+    font: var(--text);
+    color: var(--text-secondary);
+    font-weight: bold;
+    line-height: 0;
+    padding-block: 8px 1px;
+  }
+  li {
+    font: var(--text);
+    color: var(--accent-blue);
+    font-weight: bold;
+    &::marker {
+      color: var(--text-secondary);
+    }
+  }
+}
+
+.location-3 {
+    padding-top: 64px;
+  img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+  }
+  h3 {
+    font: var(--h3);
+    color: var(--text-primary);
+    line-height: 0;
+  }
+  p:first-of-type {
+    font: var(--text);
+    color: var(--text-secondary);
+  }
+  p:nth-of-type(2) {
+    font: var(--text);
+    color: var(--text-secondary);
+    font-weight: bold;
+    line-height: 0;
+    padding-block: 8px 1px;
+  }
+  li {
+    font-weight: bold;
+    &::marker {
+      color: var(--text-secondary);
+    }
+  }
+  li:nth-child(1) {
+    color: var(--accent-blue);
+  }
+  li:nth-child(2) {
+    color: var(--accent-pink);
+  }
+  li:nth-child(3) {
+    color: var(--accent-orange);
+  }
+}
