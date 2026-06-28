@@ -54,3 +54,36 @@ main {
     color: var(--text-secondary);
   }
 }
+
+.location-1 {
+  padding-top: 64px;
+  img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+  }
+  h3 {
+    font: var(--h3);
+    color: var(--text-primary);
+    line-height: 0;
+  }
+  p:first-of-type {
+    font: var(--text);
+    color: var(--text-secondary);
+  }
+  p:nth-of-type(2) {
+    font: var(--text);
+    color: var(--text-secondary);
+    font-weight: bold;
+    line-height: 0;
+    padding-block: 8px 1px;
+  }
+  li {
+    font: var(--text);
+    color: var(--accent-blue);
+    font-weight: bold;
+    &::marker {
+      color: var(--text-secondary);
+    }
+  }
+}
